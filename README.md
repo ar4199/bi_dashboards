@@ -1,6 +1,6 @@
 # OPEC Crude Oil Production Dashboard (Tableau)
 
-![Dashboard screenshot](screenshot.png)
+<img width="3218" height="1444" alt="Dashboard 1" src="https://github.com/user-attachments/assets/a3b1cc3d-8e32-4993-9082-00de9930e58d" />
 
 ## Live Dashboard
 🔗 [View on Tableau Public](https://public.tableau.com/app/profile/abdul.rahim1015/viz/OPECProductionData1973-2017/Dashboard1)
